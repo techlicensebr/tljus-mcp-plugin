@@ -1,8 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "br.com.techlicense.tljus/tljus-brasil",
+  "name": "io.github.techlicensebr/tljus-brasil",
   "title": "TLJUS · Direito Brasileiro",
   "description": "Pesquisa jurídica brasileira oficial (leis, artigos, DOU, 8 tribunais e Dropbox) via TLJUS.",
+  "repository": {
+    "url": "https://github.com/techlicensebr/tljus-mcp-plugin",
+    "source": "github"
+  },
   "version": "1.2.0",
   "websiteUrl": "https://tljus.techlicense.com.br",
   "remotes": [
