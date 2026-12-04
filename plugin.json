@@ -1,0 +1,18 @@
+﻿{
+    "name":  "tljus-brasil",
+    "displayName":  "TLJUS · Direito Brasileiro",
+    "version":  "1.2.0",
+    "description":  "Pesquisa jurídica brasileira com fontes oficiais verificadas (STJ, TCU, STF, CNJ/BNPR, TST, TJDFT, CARF, CRPS, Senado, DOU, leitura artigo por artigo na Câmara e Base de Conhecimento Dropbox/pgvector), modo Pesquisa Pública Gratuita e operação no TLJUS.",
+    "logo":  "assets/logo.png",
+    "author":  {
+                   "name":  "TechLicense",
+                   "url":  "https://tljus.techlicense.com.br"
+               },
+    "homepage":  "https://tljus.techlicense.com.br",
+    "suggestedPrompts":  [
+                             "Resolva o art. 75, II da Lei 14.133/2021 e pesquise acórdãos do TCU sobre dispensa por valor",
+                             "Audite as citações legais e jurisprudenciais deste texto conferindo links oficiais no TLJUS",
+                             "Consulte os prazos e tarefas da minha carteira jurídica no TLJUS para esta semana"
+                         ],
+    "repository":  "https://github.com/techlicensebr/tljus-mcp-plugin"
+}

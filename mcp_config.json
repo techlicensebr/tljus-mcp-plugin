@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tljus-brasil": {
+      "url": "https://api.tljus.techlicense.com.br/mcp"
+    }
+  }
+}
